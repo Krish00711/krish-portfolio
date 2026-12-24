@@ -169,7 +169,7 @@ export default function VerityPage() {
                   className={`flex flex-col items-start border-t-2 p-4 text-left transition-colors ${
                     isActive
                       ? 'border-[#7fa6c9] bg-[#10203a]'
-                      : 'border-rule bg-surface/40 hover:bg-surface/80'
+                      : 'border-rule bg-[#0f1622]/40 hover:bg-[#0f1622]/80'
                   }`}
                 >
                   <span className="font-mono text-[11px] text-[#7fa6c9]">{stage.step}</span>

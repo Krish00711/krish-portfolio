@@ -146,7 +146,7 @@ export default function HomePage() {
               Sharma<span className="text-amber">.</span>
             </h1>
 
-            <p className="mt-5 font-display text-xl font-medium text-ink/90 sm:text-2xl">
+            <p className="mt-5 font-display text-xl font-medium text-[#f1ece4]/90 sm:text-2xl">
               {PERSON.role} — building grounded AI systems and dependable full-stack products.
             </p>
 
@@ -256,7 +256,7 @@ export default function HomePage() {
       {/* ================================================================
           C. SELECTED WORK — 5 Distinct Editorial Compositions
           ================================================================ */}
-      <section className="bg-surface/25 py-20 lg:py-28">
+      <section className="bg-[#0f1622]/25 py-20 lg:py-28">
         <div className="mx-auto max-w-editorial px-5 sm:px-8 lg:px-12">
         <Reveal>
           <div className="flex flex-col gap-5 pb-12 md:flex-row md:items-end md:justify-between">

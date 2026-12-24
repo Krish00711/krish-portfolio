@@ -20,7 +20,7 @@ export default {
         mono: ['"IBM Plex Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       maxWidth: {
-        editorial: '1280px',
+        editorial: '100%',
       },
     },
   },

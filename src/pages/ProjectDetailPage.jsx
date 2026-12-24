@@ -84,7 +84,7 @@ export default function ProjectDetailPage() {
         </header>
 
         {/* Custom project-specific visualization */}
-        <section className="my-14 rounded-2xl bg-surface/75 p-6 sm:p-10">
+        <section className="my-14 rounded-2xl bg-[#0f1622]/75 p-6 sm:p-10">
           <ProjectVisual slug={project.slug} color={project.color} />
         </section>
 

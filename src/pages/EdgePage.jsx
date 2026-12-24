@@ -109,7 +109,7 @@ export default function EdgePage() {
                   className={`border-t-2 p-5 text-left transition-colors ${
                     isCurrent
                       ? 'border-[#d9785f] bg-[#211310]'
-                      : 'border-rule bg-surface/40 hover:bg-surface/80'
+                      : 'border-rule bg-[#0f1622]/40 hover:bg-[#0f1622]/80'
                   }`}
                 >
                   <p className="font-mono text-[11px] uppercase tracking-wider text-[#d9785f]">

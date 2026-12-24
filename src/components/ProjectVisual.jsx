@@ -21,7 +21,7 @@ function VerityVisual({ color }) {
       {/* Dual retrieval merging into rank fusion */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-12 sm:items-center">
         <div className="space-y-3 sm:col-span-5">
-          <div className="rounded-xl bg-surface/80 px-4 py-3.5 ring-1 ring-white/10">
+          <div className="rounded-xl bg-[#0f1622]/80 px-4 py-3.5 ring-1 ring-white/10">
             <p className="font-mono text-[11px] uppercase tracking-wider text-muted">
               Dense Vector
             </p>
@@ -30,7 +30,7 @@ function VerityVisual({ color }) {
             </p>
             <p className="mt-0.5 text-xs text-secondary">mistral-embed</p>
           </div>
-          <div className="rounded-xl bg-surface/80 px-4 py-3.5 ring-1 ring-white/10">
+          <div className="rounded-xl bg-[#0f1622]/80 px-4 py-3.5 ring-1 ring-white/10">
             <p className="font-mono text-[11px] uppercase tracking-wider text-muted">
               Lexical Match
             </p>
@@ -160,7 +160,7 @@ function EdgeVisual({ color }) {
               <span className="font-medium text-ink">{tier.label} Risk Band</span>
               <span className="font-mono text-muted">Flask /predict</span>
             </div>
-            <div className="h-2 w-full overflow-hidden rounded-full bg-white/8">
+            <div className="h-2 w-full overflow-hidden rounded-full bg-white/[0.08]">
               <div
                 className="h-full rounded-full"
                 style={{ width: tier.width, backgroundColor: tier.tone }}

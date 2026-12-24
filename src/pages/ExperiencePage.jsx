@@ -103,7 +103,7 @@ export default function ExperiencePage() {
                         {item.highlights?.length > 0 && (
                           <ul className="space-y-2.5 text-sm leading-relaxed text-ink sm:text-[15px]">
                             {item.highlights.map((h) => (
-                              <li key={h} className="border-l border-amber/70 pl-4">
+                              <li key={h} className="border-l border-[#e49e62]/70 pl-4">
                                 {h}
                               </li>
                             ))}

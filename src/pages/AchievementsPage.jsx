@@ -52,7 +52,7 @@ export default function AchievementsPage() {
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-secondary">
             Evidence-based outcomes from national hackathons, engineering internships, leadership, and academics — no filler badges.
           </p>
-          <div className="mt-10 rounded-2xl bg-surface/55 p-6">
+          <div className="mt-10 rounded-2xl bg-[#0f1622]/55 p-6">
             <MilestoneCurveSVG />
           </div>
         </header>

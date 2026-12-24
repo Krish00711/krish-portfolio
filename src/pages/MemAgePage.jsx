@@ -167,7 +167,7 @@ export default function MemAgePage() {
                   key={ev.id}
                   type="button"
                   onClick={() => applyEvent(ev)}
-                  className="block w-full border-l-2 border-[#e49e62]/60 bg-surface/65 p-4 text-left transition-colors hover:border-[#e49e62] hover:bg-surface"
+                  className="block w-full border-l-2 border-[#e49e62]/60 bg-[#0f1622]/65 p-4 text-left transition-colors hover:border-[#e49e62] hover:bg-surface"
                 >
                   <span className="font-mono text-xs uppercase tracking-wider text-[#e49e62]">
                     Trigger {ev.op}

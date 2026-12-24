@@ -36,7 +36,7 @@ export default function Navbar() {
     <header
       className={`fixed left-0 right-0 top-0 z-50 transition-colors duration-300 ${
         scrolled || open
-          ? 'bg-[#090d14]/88 border-b border-rule backdrop-blur-md'
+          ? 'bg-[#090d14]/90 border-b border-rule backdrop-blur-md'
           : 'border-b border-transparent bg-transparent'
       }`}
     >
@@ -83,7 +83,7 @@ export default function Navbar() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-bg/60 text-ink md:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-[#090d14]/60 text-ink md:hidden"
           >
             <svg viewBox="0 0 20 20" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round">
               {open ? (

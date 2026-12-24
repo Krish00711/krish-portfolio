@@ -135,7 +135,7 @@ export default function AboutPage() {
                   What pulls my attention across software and AI.
                 </h2>
               </div>
-              <div className="rounded-2xl bg-surface/55 p-4 lg:col-span-6">
+              <div className="rounded-2xl bg-[#0f1622]/55 p-4 lg:col-span-6">
                 <InterestsConstellationSVG />
               </div>
             </div>
